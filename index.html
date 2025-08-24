@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Houstel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background: url('assets/hero.png') no-repeat center center/cover;
+      height: 100vh;
+      color: #000;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo::before {
+      content: 'H';
+      font-weight: 900;
+      font-size: 30px;
+      margin-right: 5px;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      font-size: 16px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 600;
+    }
+
+    .city-button {
+      background: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      border: none;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 80px 50px;
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    .hero h2 {
+      font-size: 26px;
+      margin: 10px 0;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 20px;
+      color: #000;
+    }
+
+    .social-icons {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .social-icons a {
+      color: #000;
+      font-size: 20px;
+      transition: 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 50px 20px;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Houstel</div>
+    <nav>
+      <a href="create_account.html">Create Account</a>
+      <a href="Login.html">Login</a>
+      <a href="homie_finder.php">Find Mate</a>
+      <select class="city-button">
+        <option>Select City</option>
+        <option>Nashik</option>
+        <option>Pune</option>
+        <option>Mumbai</option>
+        <option>Delhi</option>
+      </select>
+    </nav>
+  </header>
+
+  <section class="hero">
+    
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fas fa-envelope"></i></a>
+    </div>
+  </section>
+
+</body>
+</html>
